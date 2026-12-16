@@ -9,10 +9,10 @@ import org.springframework.stereotype.Service;
 @Service
 public class CatalogService {
 
-    private final com.pluralsight.sneakerdrops.service.SneakerService sneakerService;
+    private final SneakerService sneakerService;
     private final BrandService brandService;
 
-    public CatalogService(com.pluralsight.sneakerdrops.service.SneakerService sneakerService, BrandService brandService) {
+    public CatalogService(SneakerService sneakerService, BrandService brandService) {
         this.sneakerService = sneakerService;
         this.brandService = brandService;
     }

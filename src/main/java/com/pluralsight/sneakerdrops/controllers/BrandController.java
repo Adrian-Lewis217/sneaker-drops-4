@@ -13,8 +13,10 @@ import java.util.List;
 @RestController
 @RequestMapping("/brands")
 public class BrandController {
+
     private final BrandService brandService;
 
+    // Spring hands over the BrandService it created.
     public BrandController(BrandService brandService) {
         this.brandService = brandService;
     }
