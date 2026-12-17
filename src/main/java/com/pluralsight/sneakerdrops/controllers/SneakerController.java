@@ -34,6 +34,10 @@ public class SneakerController {
     public Sneaker getById(@PathVariable int id){
         Sneaker sneaker = sneakerService.getById(id);
 
+        if (id == 0){
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Request must be greater than zero");
+        }
+
         if (sneaker == null) {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "No sneaker with id " + id);
         }
